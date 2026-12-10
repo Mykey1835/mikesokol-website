@@ -15,16 +15,19 @@ abschnitte:
     bild_text: Abschlussfoto im Studium
   - titel: Sprachen
     hintergrund: grau
+    # Ausgeblendet (zum Wiederherstellen Satz unten wieder in den Text nehmen):
+    # Meinen russischen und ukrainischen Wurzeln verdanke ich zudem Kenntnisse in Russisch und Ukrainisch.
     text: |
-      Deutsch ist meine Muttersprache. Meinen russischen und ukrainischen Wurzeln verdanke ich zudem Kenntnisse in Russisch und Ukrainisch.
+      Deutsch ist meine Muttersprache.
     # niveau: A1, A2, B1, B2, C1, C2 oder Muttersprache
     sprachen:
       - sprache: Deutsch
         niveau: Muttersprache
-      - sprache: Russisch
-        niveau: B2
-      - sprache: Ukrainisch
-        niveau: A2
+      # Ausgeblendet – zum Wiederherstellen # entfernen:
+      # - sprache: Russisch
+      #   niveau: B2
+      # - sprache: Ukrainisch
+      #   niveau: A2
       - sprache: Englisch
         niveau: B2
         hinweis: sehr gute Kenntnisse in Wort und Schrift
